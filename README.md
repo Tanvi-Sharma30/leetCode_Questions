@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0226-invert-binary-tree](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0257-binary-tree-paths) |
+| [2236-root-equals-sum-of-children](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -97,6 +98,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0129-sum-root-to-leaf-numbers](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0129-sum-root-to-leaf-numbers) |
 | [0226-invert-binary-tree](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0226-invert-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0257-binary-tree-paths) |
+| [2236-root-equals-sum-of-children](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/2236-root-equals-sum-of-children) |
 ## String
 |  |
 | ------- |
