@@ -2,27 +2,25 @@ class Solution {
 public:
     int trap(vector<int>& height) {
         int n = height.size();
-        vector<int>prefix(n);
-        vector<int>suffix(n);
-        
-        prefix[0]= height[0];
-        for(int i=1; i<=n-1;i++){
-           prefix[i]=max(prefix[i-1],height[i]);
-        }
+        int lmax=0;
+        int rmax=0;
+        int l=0;
+        int r=n-1;
+        int water=0;
+        while(l<=r){
+            if(height[l]<height[r]){
+                if(height[l]>=lmax) lmax=height[l];
+                else water+=lmax-height[l];
 
-        suffix[n-1] = height[n-1];
-        for(int i= n-2; i>=0; i--){
-            suffix[i]= max(suffix[i+1],height[i]);
+                l++;
+            }else{
+                if(height[r]>=rmax) rmax=height[r];
+                else{
+                    water+=rmax-height[r];
+                }
+                r--;
+            }
         }
-        
-        int total =0;
-        for(int i=0; i<=n-1; i++){
-            int leftMax = prefix[i];
-            int rightMax = suffix[i];
-            if(height[i]<leftMax && height[i]<rightMax){
-               total += min(leftMax, rightMax) - height[i];
-            }    
-        }
-        return total;
+        return water;
     }
 };
