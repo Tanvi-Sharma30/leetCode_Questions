@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0287-find-the-duplicate-number) |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0414-third-maximum-number) |
@@ -213,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0229-majority-element-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0229-majority-element-ii) |
 | [0264-ugly-number-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0264-ugly-number-ii) |
 | [0268-missing-number](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0387-first-unique-character-in-a-string](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0387-first-unique-character-in-a-string) |
@@ -223,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0023-merge-k-sorted-lists) |
 | [0264-ugly-number-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0264-ugly-number-ii) |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0451-sort-characters-by-frequency) |
 ## Backtracking
 |  |
@@ -236,6 +239,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0169-majority-element](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0268-missing-number) |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0414-third-maximum-number) |
@@ -284,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0229-majority-element-ii) |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0387-first-unique-character-in-a-string) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0451-sort-characters-by-frequency) |
 | [3228-maximum-number-of-operations-to-move-ones-to-the-end](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/3228-maximum-number-of-operations-to-move-ones-to-the-end) |
@@ -317,12 +322,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bucket Sort
 |  |
 | ------- |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 | [0451-sort-characters-by-frequency](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0451-sort-characters-by-frequency) |
 ## Divide and Conquer
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0023-merge-k-sorted-lists) |
 | [0169-majority-element](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0169-majority-element) |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 ## Merge Sort
 |  |
 | ------- |
@@ -331,4 +338,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0023-merge-k-sorted-lists) |
+## Quickselect
+|  |
+| ------- |
+| [0347-top-k-frequent-elements](https://github.com/Tanvi-Sharma30/leetCode_Questions/tree/master/0347-top-k-frequent-elements) |
 <!---LeetCode Topics End-->
